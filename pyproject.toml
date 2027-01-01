@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "python-quickbooks"
-version = "0.9.4"
+version = "0.9.5"
 description = "A Python library for accessing the QuickBooks API."
 readme = "README.md"
 license = "MIT"
@@ -22,7 +22,7 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-  "intuit-oauth==1.2.4",
+  "intuit-oauth==1.2.8",
   "requests>=2.26.0",
   "simplejson>=3.17.0",
   "python-dateutil",
